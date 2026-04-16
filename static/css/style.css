@@ -1,0 +1,163 @@
+body {
+
+background: linear-gradient(
+135deg,
+#667eea,
+#764ba2
+);
+
+font-family: 'Segoe UI', sans-serif;
+
+min-height: 100vh;
+
+display: flex;
+
+align-items: center;
+
+justify-content: center;
+
+}
+
+/* Container */
+
+.container {
+
+max-width: 700px;
+
+}
+
+/* Cards */
+
+.card {
+
+padding: 30px;
+
+border-radius: 15px;
+
+box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+
+margin-bottom: 25px;
+
+background: white;
+
+text-align: center;
+
+}
+
+/* Upload Page */
+
+.upload-card {
+
+padding: 40px;
+
+}
+
+/* Titles */
+
+.title {
+
+font-size: 2.5rem;
+
+font-weight: bold;
+
+margin-bottom: 10px;
+
+}
+
+.subtitle {
+
+color: gray;
+
+margin-bottom: 25px;
+
+}
+
+/* Buttons */
+
+.modern-btn {
+
+background: linear-gradient(
+45deg,
+#667eea,
+#764ba2
+);
+
+color: white;
+
+font-weight: bold;
+
+padding: 12px;
+
+border-radius: 10px;
+
+border: none;
+
+transition: 0.3s;
+
+}
+
+.modern-btn:hover {
+
+transform: scale(1.05);
+
+}
+
+/* Input */
+
+.modern-input {
+
+padding: 10px;
+
+border-radius: 8px;
+
+}
+
+/* Score Circle */
+
+.score-circle {
+
+font-size: 40px;
+
+font-weight: bold;
+
+color: #667eea;
+
+margin-top: 10px;
+
+}
+
+/* Skills */
+
+.skill-badge {
+
+display: inline-block;
+
+background: #667eea;
+
+color: white;
+
+padding: 8px 14px;
+
+margin: 5px;
+
+border-radius: 20px;
+
+font-size: 14px;
+
+}
+
+/* Suggestions */
+
+.suggestion-box {
+
+text-align: left;
+
+background: #f4f4f4;
+
+padding: 15px;
+
+border-radius: 10px;
+
+white-space: pre-wrap;
+
+}

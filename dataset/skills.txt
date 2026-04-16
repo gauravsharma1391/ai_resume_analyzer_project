@@ -1,0 +1,186 @@
+python
+java
+c
+c++
+c#
+javascript
+typescript
+go
+rust
+kotlin
+swift
+php
+ruby
+scala
+
+html
+css
+bootstrap
+tailwind
+sass
+less
+
+react
+angular
+vue
+nextjs
+nuxtjs
+jquery
+
+nodejs
+expressjs
+django
+flask
+fastapi
+spring
+springboot
+laravel
+asp.net
+
+mysql
+postgresql
+mongodb
+sqlite
+oracle
+redis
+firebase
+cassandra
+elasticsearch
+
+machine learning
+deep learning
+data science
+artificial intelligence
+natural language processing
+nlp
+computer vision
+reinforcement learning
+supervised learning
+unsupervised learning
+
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+tensorflow
+keras
+pytorch
+xgboost
+lightgbm
+
+data analysis
+data visualization
+data mining
+data warehousing
+etl
+
+big data
+hadoop
+spark
+kafka
+hive
+
+aws
+azure
+google cloud
+gcp
+
+docker
+kubernetes
+jenkins
+github actions
+gitlab ci/cd
+
+linux
+unix
+windows server
+
+git
+github
+bitbucket
+
+rest api
+graphql
+microservices
+soap
+
+object oriented programming
+oop
+design patterns
+mvc
+mvvm
+
+testing
+unit testing
+integration testing
+selenium
+pytest
+junit
+
+cybersecurity
+network security
+ethical hacking
+penetration testing
+
+blockchain
+web3
+solidity
+ethereum
+
+iot
+embedded systems
+arduino
+raspberry pi
+
+android
+android studio
+ios development
+
+power bi
+tableau
+excel
+advanced excel
+
+project management
+agile
+scrum
+kanban
+
+communication
+teamwork
+leadership
+problem solving
+
+ui/ux
+figma
+adobe xd
+photoshop
+illustrator
+
+devops
+ci/cd
+monitoring
+logging
+
+api development
+software development
+web development
+mobile development
+
+nlp transformers
+bert
+gpt
+llm
+langchain
+faiss
+vector database
+
+sql
+nosql
+database design
+
+performance tuning
+system design
+cloud computing
+distributed systems
